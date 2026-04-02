@@ -1,6 +1,17 @@
 {
-  "name": "Devcontainer",
-  "build": {
-    "dockerfile": "Dockerfile"
+  "name": "Tastee Next.js",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:22",
+  "features": {
+    "ghcr.io/devcontainers/features/node:1": {
+      "version": "22"
+    }
+  },
+  "postCreateCommand": "corepack enable && corepack prepare pnpm@9 --activate && pnpm install",
+  "forwardPorts": [3000],
+  "portsAttributes": {
+    "3000": {
+      "label": "Next.js Dev",
+      "onAutoForward": "notify"
+    }
   }
 }

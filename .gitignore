@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+.next/
+out/
+build/
+
+# Logs
+*.log
+setup-failure-*.log
+
+# IDE
+.DS_Store

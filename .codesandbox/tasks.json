@@ -1,7 +1,30 @@
 {
-  // These tasks will run in order when initializing your CodeSandbox project.
-  "setupTasks": [],
-
-  // These tasks can be run from CodeSandbox. Running one will open a log in the app.
-  "tasks": {}
+  "setupTasks": [
+    {
+      "name": "Install Dependencies",
+      "command": "pnpm install"
+    }
+  ],
+  "tasks": {
+    "dev": {
+      "name": "Development Server",
+      "command": "pnpm dev",
+      "runAtStart": false,
+      "preview": {
+        "port": 3000
+      }
+    },
+    "build": {
+      "name": "Build",
+      "command": "pnpm build"
+    },
+    "typecheck": {
+      "name": "Type Check",
+      "command": "pnpm typecheck"
+    },
+    "lint": {
+      "name": "Lint",
+      "command": "pnpm lint"
+    }
+  }
 }
